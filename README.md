@@ -42,4 +42,5 @@ if you see me being rude with people interacting with me please do not think I'm
 
 
 thank you for reading this<33 !
+[![Hits](https://hits.sh/github.com/Oxlivervet.svg)](https://hits.sh/github.com/Oxlivervet/)
           ─ ⊹ ⊱ ☆ ⊰ ⊹ ─
