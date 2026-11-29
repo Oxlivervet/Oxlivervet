@@ -38,9 +38,9 @@ PLEASE allow me to know if my personality discomforts you in any way.𓈒⟡₊�
 ★ 
 
 
-if you see me being rude with people interacting with me please do not think I'm like that with everyone  T–T..
+if you see me being rude with people interacting with me please do not think I'm like that with everyoneT–T..
 
 
-thank you for reading this<33 !
-[![Hits](https://hits.sh/github.com/Oxlivervet.svg)](https://hits.sh/github.com/Oxlivervet/)
+thank you for reading this<33
+
           ─ ⊹ ⊱ ☆ ⊰ ⊹ ─
